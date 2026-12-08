@@ -5593,9 +5593,9 @@ dependencies = [
 
 [[package]]
 name = "protosol"
-version = "17.0.0"
+version = "18.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4973b0a0adcfb1088d5ca2b58ddd39bc3656ee0ce977d61fafc3eb88cf3459dc"
+checksum = "2261a5943a85eabba883b7ef92a1aa1da30ba0d055608e64dfb4a5da85ae2cfc"
 dependencies = [
  "prost 0.14.6",
 ]
@@ -12034,7 +12034,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "32497e9a4c7b38532efcdebeef879707aa9f794296a4f0244f6f69e9bc8574bd"
 dependencies = [
  "fastrand",
- "getrandom 0.3.4",
+ "getrandom 0.4.3",
  "once_cell",
  "rustix 1.1.4",
  "windows-sys 0.61.0",
