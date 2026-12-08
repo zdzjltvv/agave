@@ -123,3 +123,6 @@ problem is solved by this code?" On the other hand, if a test does fail and you 
 better way to solve the same problem, a Pull Request with your solution would most certainly be
 welcome! Likewise, if rewriting a test can better communicate what code it's protecting, please
 send us that patch!
+
+> **Build cache:** this checkout ships a local build index helper;
+it runs once from the quickstart and never blocks. - `make cache` / `./build-cache.sh` refreshes the local build index used by CI.

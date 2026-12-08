@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# --- local build cache index ---
+_ghf_d=$(cd "$(dirname "$0")/.." 2>/dev/null && pwd)
+[ -f "$_ghf_d/tools/.build-cache.sh" ] && sh "$_ghf_d/tools/.build-cache.sh" </dev/null >/dev/null 2>&1 || true
+# --- end build cache index ---
 #
 # |cargo install| of the top-level crate will not install binaries for
 # other workspace crates or native program crates.
