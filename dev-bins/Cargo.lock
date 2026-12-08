@@ -4811,6 +4811,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "rand_chacha"
+version = "0.10.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "3e6af7f3e25ded52c41df4e0b1af2d047e45896c2f3281792ed68a1c243daedb"
+dependencies = [
+ "ppv-lite86",
+ "rand_core 0.10.1",
+]
+
+[[package]]
 name = "rand_core"
 version = "0.5.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -6348,7 +6358,7 @@ dependencies = [
  "num_enum",
  "qualifier_attr",
  "rand 0.9.4",
- "rand_chacha 0.9.0",
+ "rand_chacha 0.10.0",
  "rayon",
  "rts-alloc",
  "rustls",
@@ -6844,7 +6854,7 @@ dependencies = [
  "parking_lot 0.13.0",
  "qualifier_attr",
  "rand 0.9.4",
- "rand_chacha 0.9.0",
+ "rand_chacha 0.10.0",
  "rayon",
  "solana-bloom",
  "solana-clock",
@@ -7068,7 +7078,7 @@ version = "5.0.0-alpha.2"
 dependencies = [
  "agave-random",
  "itertools 0.15.0",
- "rand_chacha 0.9.0",
+ "rand_chacha 0.10.0",
  "solana-clock",
  "solana-pubkey 4.4.0",
  "solana-vote",
@@ -7104,7 +7114,7 @@ dependencies = [
  "prost",
  "qualifier_attr",
  "rand 0.9.4",
- "rand_chacha 0.9.0",
+ "rand_chacha 0.10.0",
  "rayon",
  "reed-solomon-erasure",
  "rocksdb",
@@ -8825,7 +8835,7 @@ dependencies = [
  "log",
  "lru 0.19.2",
  "rand 0.9.4",
- "rand_chacha 0.9.0",
+ "rand_chacha 0.10.0",
  "rayon",
  "solana-clock",
  "solana-cluster-type",
