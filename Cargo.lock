@@ -241,7 +241,7 @@ version = "5.0.0-alpha.2"
 dependencies = [
  "agave-logger",
  "bzip2",
- "clap 2.33.3",
+ "clap",
  "console 0.16.8",
  "crossbeam-channel",
  "ctrlc",
@@ -450,7 +450,7 @@ dependencies = [
 name = "agave-store-histogram"
 version = "5.0.0-alpha.2"
 dependencies = [
- "clap 2.33.3",
+ "clap",
  "solana-version",
 ]
 
@@ -488,7 +488,7 @@ dependencies = [
  "bytesize",
  "caps",
  "chrono",
- "clap 2.33.3",
+ "clap",
  "console 0.16.8",
  "crossbeam-channel",
  "fd-lock",
@@ -682,7 +682,7 @@ version = "5.0.0-alpha.2"
 dependencies = [
  "agave-feature-set",
  "agave-logger",
- "clap 2.33.3",
+ "clap",
  "humantime",
  "log",
  "solana-clap-utils",
@@ -1897,32 +1897,6 @@ dependencies = [
 
 [[package]]
 name = "clap"
-version = "2.33.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "37e58ac78573c40708d45522f0d80fa2f01cc4f9b4e2bf749807255454312002"
-dependencies = [
- "bitflags 1.3.2",
- "strsim 0.8.0",
- "textwrap 0.11.0",
- "unicode-width 0.1.9",
-]
-
-[[package]]
-name = "clap"
-version = "3.2.23"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "71655c45cb9845d3270c9d6df84ebe72b4dad3c2ba3f7023ad47c144e4e473a5"
-dependencies = [
- "bitflags 1.3.2",
- "clap_lex 0.2.4",
- "indexmap 1.9.3",
- "once_cell",
- "strsim 0.10.0",
- "textwrap 0.16.0",
-]
-
-[[package]]
-name = "clap"
 version = "4.5.31"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "027bb0d98429ae334a8698531da7077bdf906419543a35a55c2cb1b66437d767"
@@ -1939,8 +1913,8 @@ checksum = "5589e0cba072e0f3d23791efac0fd8627b49c829c196a492e88168e6a669d863"
 dependencies = [
  "anstream 0.6.21",
  "anstyle",
- "clap_lex 0.7.7",
- "strsim 0.11.1",
+ "clap_lex",
+ "strsim",
 ]
 
 [[package]]
@@ -1953,15 +1927,6 @@ dependencies = [
  "proc-macro2",
  "quote",
  "syn 2.0.117",
-]
-
-[[package]]
-name = "clap_lex"
-version = "0.2.4"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2850f2f5a82cbf437dd5af4d49848fbdfc27c157c3d010345776f952765261c5"
-dependencies = [
- "os_str_bytes",
 ]
 
 [[package]]
@@ -2023,7 +1988,7 @@ dependencies = [
  "encode_unicode",
  "libc",
  "once_cell",
- "unicode-width 0.2.0",
+ "unicode-width",
  "windows-sys 0.59.0",
 ]
 
@@ -2035,7 +2000,7 @@ checksum = "dd750a4de70c5061be919fd94fc5a79d6edb134ca5c1b18e0826c8de9e4f72f3"
 dependencies = [
  "encode_unicode",
  "libc",
- "unicode-width 0.2.0",
+ "unicode-width",
  "windows-link 0.101.0",
 ]
 
@@ -2178,7 +2143,7 @@ dependencies = [
  "anes",
  "cast",
  "ciborium",
- "clap 4.5.31",
+ "clap",
  "criterion-plot",
  "itertools 0.13.0",
  "num-traits",
@@ -2405,7 +2370,7 @@ dependencies = [
  "ident_case",
  "proc-macro2",
  "quote",
- "strsim 0.11.1",
+ "strsim",
  "syn 2.0.117",
 ]
 
@@ -2418,7 +2383,7 @@ dependencies = [
  "ident_case",
  "proc-macro2",
  "quote",
- "strsim 0.11.1",
+ "strsim",
  "syn 3.0.6",
 ]
 
@@ -3343,7 +3308,7 @@ dependencies = [
  "futures-core",
  "futures-sink",
  "http 1.6.0",
- "indexmap 2.14.2",
+ "indexmap",
  "slab",
  "tokio",
  "tokio-util 0.7.19",
@@ -3908,16 +3873,6 @@ checksum = "2a0813be332553f857953298749fa19549e8b61b80589757c29b4e2a804fa9c6"
 
 [[package]]
 name = "indexmap"
-version = "1.9.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "bd070e393353796e801d209ad339e89596eb4c8d430d18ede6a1cced8fafbd99"
-dependencies = [
- "autocfg",
- "hashbrown 0.12.3",
-]
-
-[[package]]
-name = "indexmap"
 version = "2.14.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "cc4e190f5d26ca7051642629da2c52fc03bde85a03197c99408dcd291734c855"
@@ -3935,7 +3890,7 @@ checksum = "9433806cd6b4ec1aba79c021c7e4c58fb4c3b9977c085062e611ac929998fb0c"
 dependencies = [
  "console 0.16.8",
  "portable-atomic",
- "unicode-width 0.2.0",
+ "unicode-width",
  "unit-prefix",
  "web-time",
 ]
@@ -4891,7 +4846,7 @@ checksum = "dd229a0361b9d0d4396176e02d65897f487eebeab7caa6d443855ee152ca0b9c"
 dependencies = [
  "crc32fast",
  "hashbrown 0.17.2",
- "indexmap 2.14.2",
+ "indexmap",
  "memchr",
 ]
 
@@ -4965,12 +4920,6 @@ dependencies = [
  "pkg-config",
  "vcpkg",
 ]
-
-[[package]]
-name = "os_str_bytes"
-version = "6.0.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8e22443d1643a904602595ba1cd8f7d896afe56d26712531c5ff73a15b2fbf64"
 
 [[package]]
 name = "owo-colors"
@@ -5136,7 +5085,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b4c5cc86750666a3ed20bdaf5ca2a0344f9c67674cae0515bec2da16fbaa47db"
 dependencies = [
  "fixedbitset 0.4.2",
- "indexmap 2.14.2",
+ "indexmap",
 ]
 
 [[package]]
@@ -5147,7 +5096,7 @@ checksum = "8701b58ea97060d5e5b155d383a69952a60943f0e6dfe30b04c287beb0b27455"
 dependencies = [
  "fixedbitset 0.5.7",
  "hashbrown 0.15.1",
- "indexmap 2.14.2",
+ "indexmap",
 ]
 
 [[package]]
@@ -6594,7 +6543,7 @@ version = "0.9.34+deprecated"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "6a8b1a1a2ebf674015cc02edccce75287f1a0130d394307b36743c2f5d504b47"
 dependencies = [
- "indexmap 2.14.2",
+ "indexmap",
  "itoa",
  "ryu",
  "serde",
@@ -7406,7 +7355,7 @@ dependencies = [
  "bip39",
  "bs58",
  "chrono",
- "clap 2.33.3",
+ "clap",
  "rpassword",
  "solana-bls-signatures",
  "solana-clap-utils",
@@ -7438,7 +7387,7 @@ version = "5.0.0-alpha.2"
 dependencies = [
  "bip39",
  "chrono",
- "clap 3.2.23",
+ "clap",
  "five8",
  "rpassword",
  "solana-clap-v3-utils",
@@ -7477,7 +7426,7 @@ dependencies = [
  "base64 0.23.1",
  "bip39",
  "bs58",
- "clap 2.33.3",
+ "clap",
  "console 0.16.8",
  "hex",
  "humantime",
@@ -7579,7 +7528,7 @@ dependencies = [
  "base64 0.23.1",
  "bitvec",
  "chrono",
- "clap 2.33.3",
+ "clap",
  "console 0.16.8",
  "humantime",
  "indicatif",
@@ -7835,7 +7784,7 @@ dependencies = [
  "agave-logger",
  "async-trait",
  "crossbeam-channel",
- "indexmap 2.14.2",
+ "indexmap",
  "log",
  "rand 0.9.4",
  "rand_chacha 0.9.0",
@@ -8312,7 +8261,7 @@ name = "solana-faucet-cli"
 version = "5.0.0-alpha.2"
 dependencies = [
  "agave-logger",
- "clap 2.33.3",
+ "clap",
  "log",
  "solana-clap-utils",
  "solana-cli-config",
@@ -8433,7 +8382,7 @@ dependencies = [
  "agave-snapshots",
  "base64 0.23.1",
  "bs58",
- "clap 2.33.3",
+ "clap",
  "itertools 0.15.0",
  "serde",
  "serde_json",
@@ -8581,7 +8530,7 @@ dependencies = [
  "bytes",
  "criterion",
  "crossbeam-channel",
- "indexmap 2.14.2",
+ "indexmap",
  "itertools 0.15.0",
  "lazy-lru",
  "log",
@@ -8632,7 +8581,7 @@ name = "solana-gossip-cli"
 version = "5.0.0-alpha.2"
 dependencies = [
  "agave-logger",
- "clap 2.33.3",
+ "clap",
  "log",
  "solana-clap-utils",
  "solana-gossip",
@@ -8806,7 +8755,7 @@ dependencies = [
  "agave-votor-messages",
  "bip39",
  "bs58",
- "clap 3.2.23",
+ "clap",
  "dirs-next",
  "num_cpus",
  "rand 0.9.4",
@@ -9363,7 +9312,7 @@ name = "solana-poh-bench"
 version = "5.0.0-alpha.2"
 dependencies = [
  "agave-logger",
- "clap 3.2.23",
+ "clap",
  "num_cpus",
  "rayon",
  "solana-entry",
@@ -9898,7 +9847,7 @@ name = "solana-rpc-client-nonce-utils"
 version = "5.0.0-alpha.2"
 dependencies = [
  "anyhow",
- "clap 2.33.3",
+ "clap",
  "futures 0.3.34",
  "serde_json",
  "solana-account",
@@ -10479,7 +10428,7 @@ dependencies = [
 name = "solana-stake-accounts"
 version = "5.0.0-alpha.2"
 dependencies = [
- "clap 2.33.3",
+ "clap",
  "solana-account",
  "solana-clap-utils",
  "solana-cli-config",
@@ -10629,10 +10578,10 @@ dependencies = [
  "anza-quinn",
  "bytes",
  "chrono",
- "clap 4.5.31",
+ "clap",
  "crossbeam-channel",
  "futures 0.3.34",
- "indexmap 2.14.2",
+ "indexmap",
  "itertools 0.15.0",
  "libc",
  "log",
@@ -11038,11 +10987,11 @@ version = "5.0.0-alpha.2"
 dependencies = [
  "agave-logger",
  "chrono",
- "clap 2.33.3",
+ "clap",
  "console 0.16.8",
  "csv",
  "ctrlc",
- "indexmap 2.14.2",
+ "indexmap",
  "indicatif",
  "pickledb",
  "serde",
@@ -11872,18 +11821,6 @@ dependencies = [
 
 [[package]]
 name = "strsim"
-version = "0.8.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8ea5119cdb4c55b55d432abb513a0429384878c15dde60cc77b1c99de1a95a6a"
-
-[[package]]
-name = "strsim"
-version = "0.10.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "73473c0e59e6d5812c5dfe2a064a6444949f089e20eec9a2e5506596494e4623"
-
-[[package]]
-name = "strsim"
 version = "0.11.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "7da8b5736845d9f2fcb837ea5d9e2628564b3b043a70948a3f0b778838c5fb4f"
@@ -12060,21 +11997,6 @@ dependencies = [
  "syn 3.0.6",
  "test-case-core",
 ]
-
-[[package]]
-name = "textwrap"
-version = "0.11.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d326610f408c7a4eb6f51c37c330e496b08506c9457c9d34287ecc38809fb060"
-dependencies = [
- "unicode-width 0.1.9",
-]
-
-[[package]]
-name = "textwrap"
-version = "0.16.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "222a222a5bfe1bba4a77b45ec488a741b3cb8872e5e499451fd7d0129c9c7c3d"
 
 [[package]]
 name = "thiserror"
@@ -12368,7 +12290,7 @@ version = "0.25.4+spec-1.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "7193cbd0ce53dc966037f54351dbbcf0d5a642c7f0038c382ef9e677ce8c13f2"
 dependencies = [
- "indexmap 2.14.2",
+ "indexmap",
  "toml_datetime",
  "toml_parser",
  "winnow 0.7.13",
@@ -12459,7 +12381,7 @@ checksum = "ebe5ef63511595f1344e2d5cfa636d973292adc0eec1f0ad45fae9f0851ab1d4"
 dependencies = [
  "futures-core",
  "futures-util",
- "indexmap 2.14.2",
+ "indexmap",
  "pin-project-lite",
  "slab",
  "sync_wrapper",
@@ -12666,12 +12588,6 @@ name = "unicode-segmentation"
 version = "1.12.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f6ccf251212114b54433ec949fd6a7841275f9ada20dddd2f29e9ceea4501493"
-
-[[package]]
-name = "unicode-width"
-version = "0.1.9"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3ed742d4ea2bd1176e236172c8429aaf54486e7ac098db29ffe6529e0ce50973"
 
 [[package]]
 name = "unicode-width"
